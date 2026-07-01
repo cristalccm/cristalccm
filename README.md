@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Cristal! 👋
 
-<!--
-**cristalccm/cristalccm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a front-end web designer and developer with a passion for creating clean, accessible, and responsive websites.
 
-Here are some ideas to get you started:
+🎓 B.A. in Web Design & Development (Summa Cum Laude)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- WordPress
+- Responsive Design
+- Accessibility (WCAG)
+- Git & GitHub
+- Bootstrap
+
+## Portfolio
+
+🌐 https://cristalccm.github.io
+
+## Featured Projects
+
+- Sunshine Ridge Childcare Center
+- HH Candle Collection
+- Haney Contractors
+
+Currently looking for opportunities in front-end development and web design.
